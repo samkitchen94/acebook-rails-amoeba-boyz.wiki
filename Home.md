@@ -1,3 +1,7 @@
 Welcome to the acebook-rails-amoeba-boyz wiki!
 
 ![The Amoeba Boyz](https://github.com/breycarr/acebook-rails-amoeba-boyz/blob/master/public/images/tumblr_m2amz1nvHw1qjj2ado1_400.png?raw=true)
+
+Dev Blog
+
+[Day 1](day_1.md)
