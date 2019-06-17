@@ -4,4 +4,4 @@ Welcome to the acebook-rails-amoeba-boyz wiki!
 
 Dev Blog
 
-[Day 1](day_1.md)
+[Day 1](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/Day-1)
