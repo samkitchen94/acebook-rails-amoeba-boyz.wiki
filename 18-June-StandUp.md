@@ -1,6 +1,6 @@
 ## What we working on: 
-* Creating sign in page. (Sam also) 
-* User story 1 Mob with travis. 
+* User story 1: Creating the sign up page.
+* Mobbing through heroku and travis setup. 
 	
 ## What are our blockers: 
 * Possibly the test database and maybe making it local. 
