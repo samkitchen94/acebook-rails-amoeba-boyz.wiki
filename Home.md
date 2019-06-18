@@ -6,9 +6,5 @@ Welcome to the acebook-rails-amoeba-boyz wiki!
 #### Sprint 1
 [Day 1](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/17-June-2019)
 
-[Day 2]()
 
 #### Sprint 2
-[Day 3]
-
-[Day 4]
