@@ -1,5 +1,3 @@
-# June 19th Retro
-
 ## What we did?
 * Deployed app on Heroku
 * Set up automatic deployment to Heroku
