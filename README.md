@@ -12,7 +12,7 @@ The project is provided by Makers Academy as week eight’s group challenge; thi
 
 Visit https://acebook-rails-amoeba-boyz.herokuapp.com
 
-## HOW TO USE THE APP*
+## HOW TO USE THE APP
 Visit the root page and sign up with email and password. If you already have an account,.
 
 Click ‘New post’ to add a post
