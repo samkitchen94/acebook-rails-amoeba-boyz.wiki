@@ -1,6 +1,7 @@
+## PURPOSE OF THIS PROJECT
 The aim of this project was to use high quality processes to build a ruby on rails full stack web application within a team.
 
-Fork this repository `https://github.com/samkitchen94/acebook-d-railed`
+Fork this repository `https://github.com/samkitchen94/acebook-rails-amoeba-boyz`
 
 The requirement was to build a facebook clone where a user can signup, write, update, and delete posts, and view posts from all users. In addition to the web application’s user stories we were required to approach the build with the Agile project management methodology.
 
@@ -9,7 +10,7 @@ The project is provided by Makers Academy as week eight’s group challenge; thi
 
 *ON HEROKU*
 
-Visit https://acebook-d-railed.herokuapp.com
+Visit https://acebook-rails-amoeba-boyz.herokuapp.com
 
 ## HOW TO USE THE APP*
 Visit the root page and sign up with email and password. If you already have an account,.
