@@ -10,5 +10,9 @@ Got a strong understanding of simplecov and rubocop and the config of both of th
 
 What do we want to improve on?
 Time estimations of tasks - we have been underestimating the time it will take to get familiar with new pieces of technology 
+STOP USING THE WORD EASY - NOTHING IS EASY 
+
+
+
 
 
