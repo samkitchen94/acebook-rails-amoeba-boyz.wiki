@@ -10,8 +10,25 @@ Welcome to the acebook-rails-amoeba-boyz wiki!
 
 [Day 2 - Retro](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/18-June-Retro)
 
-[Day 3 - StandUp](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/Day-3-Standup)
+[Day 3 - StandUp](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/19-June-Standup)
 
 [Day 3 - Retro](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/June-19th-Retro)
 
 #### Sprint 2
+[Day 1 - Standup](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/20-June-Standup)
+
+[Day 1 - Retro](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/20-June-Retro)
+
+[Day 2 - Standup]
+
+[Day 2 - Retro](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/21-June-Retro)
+
+#### Sprint 3
+
+[Day 1 - Standup](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/24-June-Standup)
+
+[Day 1 - Retro]
+
+[Day 2 - Standup]
+
+[Day 2 - Retro]
