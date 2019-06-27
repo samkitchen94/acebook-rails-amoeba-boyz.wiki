@@ -34,7 +34,7 @@ Welcome to the acebook-rails-amoeba-boyz wiki!
 
 [Day 2 - Standup]
 
-[Day 2 - Retro]
+[Day 2 - Retro] (https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/26-June-Retro)
 
 #### Sprint 4
 
