@@ -2,8 +2,6 @@ Welcome to the acebook-rails-amoeba-boyz wiki!
 
 ![The Amoeba Boyz](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/blob/master/public/images/tumblr_m2amz1nvHw1qjj2ado1_400.png?raw=true)
 
-## [README Draft](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/README)
-
 ## Dev Diaries
 #### Sprint 1
 [Day 1 - Retro](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/17-June-Retro)
