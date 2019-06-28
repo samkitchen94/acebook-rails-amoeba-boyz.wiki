@@ -1,6 +1,6 @@
 Welcome to the acebook-rails-amoeba-boyz wiki!
 
-![The Amoeba Boyz](https://github.com/breycarr/acebook-rails-amoeba-boyz/blob/master/public/images/tumblr_m2amz1nvHw1qjj2ado1_400.png?raw=true)
+![The Amoeba Boyz](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/blob/master/public/images/tumblr_m2amz1nvHw1qjj2ado1_400.png?raw=true)
 
 ## README Draft
 [Version 1](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/README)
@@ -34,7 +34,7 @@ Welcome to the acebook-rails-amoeba-boyz wiki!
 
 #### Sprint 4
 
-[Day 1 - Retro] (https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/26-June-Retro)
+[Day 1 - Retro](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/26-June-Retro)
 
 [Day 2 - Standup](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/27-June-Standup)
 
