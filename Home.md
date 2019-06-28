@@ -39,4 +39,4 @@ Welcome to the acebook-rails-amoeba-boyz wiki!
 
 [Day 3 - Standup](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/28-June-Standup)
 
-**[Project Retro](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/Project-Retro)
+**[Project Retro](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/Project-Retro)**
