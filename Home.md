@@ -28,7 +28,7 @@ Welcome to the acebook-rails-amoeba-boyz wiki!
 
 [Day 1 - Standup](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/24-June-Standup)
 
-[Day 1 - Retro] (https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/24-June-Retro)
+[Day 1 - Retro](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/24-June-Retro)
 
 [Day 2 - Retro](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/25-June-Retro)
 
@@ -40,6 +40,6 @@ Welcome to the acebook-rails-amoeba-boyz wiki!
 
 [Day 2 - Retro](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/27-June-Retro)
 
-[Day 3 - Standup]
+[Day 3 - Standup](https://github.com/samkitchen94/acebook-rails-amoeba-boyz/wiki/28-June-Standup)
 
 [Day 3 - Retro]
