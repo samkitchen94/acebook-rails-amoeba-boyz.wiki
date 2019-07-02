@@ -13,8 +13,12 @@ The project is provided by Makers Academy as week eight’s group challenge; thi
 Visit https://acebook-rails-amoeba-boyz.herokuapp.com
 
 ## HOW TO USE THE APP
-Visit the root page and sign up with email and password. If you already have an account,.
+• Visit the root page. If you have not signed up, click the "Sign up" link in the top right of the navigation bar, and sign up with your name, email and password. 
 
+• If you already have an account, follow the 'Sign in' link and proceed to sign in.  
+• Click link 'All Posts' to view a newsfeed of the stories 
+• 
+• 
 Click ‘New post’ to add a post
 
 Add a message to the message field.
